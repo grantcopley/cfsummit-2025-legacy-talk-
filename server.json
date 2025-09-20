@@ -1,0 +1,10 @@
+{
+    "app":{
+        "cfengine":"adobe@2023",
+        "libDirs":"./lib"
+    },
+    "jvm":{
+        "heapSize":"1024",
+        "javaVersion":"openjdk17"
+    }
+}
