@@ -4,5 +4,8 @@
     },
     "installPaths":{
         "testbox":"testbox/"
+    },
+    "testbox":{
+        "runner":"/tests/runner.cfm"
     }
 }
