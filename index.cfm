@@ -42,21 +42,22 @@
             margin: 20px;
         }
         .header {
-            background-color: #003366;
+            background-color: #4F9890;
             color: white;
             padding: 15px;
             text-align: center;
             margin-bottom: 20px;
-            /* animation: flashColors 2s infinite; */
+            animation: flashColors 2s infinite;
         }
 
         @keyframes flashColors {
-            0% { background-color: #003366; color: white; transform: scale(1); }
-            25% { background-color: #ff0066; color: yellow; transform: scale(1.05); }
-            50% { background-color: #00ff66; color: red; transform: scale(1.1); }
-            75% { background-color: #6600ff; color: orange; transform: scale(1.05); }
-            100% { background-color: #003366; color: white; transform: scale(1); }
+            0% { background-color: #E2E8F0; color: #167A32; transform: scale(1); }
+            25% { background-color: #B22222; color: #E2E8F0; transform: scale(1.05); }
+            50% { background-color: #167A32; color: #B22222; transform: scale(1.1); }
+            75% { background-color: #555555; color: #E2E8F0; transform: scale(1.05); }
+            100% { background-color: #E2E8F0; color: #167A32; transform: scale(1); }
         }
+
         .message {
             background-color: #90EE90;
             padding: 10px;
@@ -69,18 +70,29 @@
             background-color: white;
         }
         th, td {
-            border: 1px solid #ccc;
+            border: 1px solid #B22222;
             padding: 8px;
             text-align: left;
         }
         th {
-            background-color: #4CAF50;
+            background-color: #B22222;
             color: white;
         }
-        .status-pending { color: orange; font-weight: bold; }
-        .status-shipped { color: green; font-weight: bold; }
-        .status-cancelled { color: red; font-weight: bold; }
-        .action-buttons { white-space: nowrap; }
+        .status-pending { 
+            color: #FFA500; 
+            font-weight: bold; 
+        }
+        .status-shipped { 
+            color: #167A32; 
+            font-weight: bold; 
+        }
+        .status-cancelled { 
+            color: #B22222; 
+            font-weight: bold; 
+        }
+        .action-buttons { 
+            white-space: nowrap; 
+        }
         .btn {
             padding: 5px 10px;
             margin: 2px;
@@ -88,12 +100,18 @@
             cursor: pointer;
             font-size: 12px;
         }
-        .btn-delete { background-color: #ff4444; color: white; }
-        .btn-status { background-color: #4444ff; color: white; }
+        .btn-delete { 
+            background-color: #B22222; 
+            color: white; 
+        }
+        .btn-status { 
+            background-color: #4F9890; 
+            color: white; 
+        }
         .footer {
             margin-top: 20px;
             text-align: center;
-            color: #666;
+            color: #555555;
             font-size: 12px;
         }
     </style>
@@ -210,6 +228,7 @@
 
             // Auto-refresh every 5 minutes (legacy pattern)
             setTimeout(function() {
+                return;
                 if (confirm('Auto-refresh: Would you like to reload the orders?')) {
                     window.location.reload();
                 }
